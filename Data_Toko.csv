@@ -1,0 +1,100 @@
+ID,Nama_Produk,Kategori,Harga_Beli,Harga_Jual,Stok_Rata2,Terjual_Per_Bulan,Restock_Per_Bulan,Margin_Persen,Omzet_Bulan,Laba_Bulan,Perputaran_Stok,Skor_Kelarisan,Kelas,Peran
+P001,Minyak Goreng Rizki 1L,"Minyak, Beras & Sembako",17500,19000,24,85,4,0.079,1615000,127500,3.54,50.37,Laris,Training
+P002,Minyak Goreng Bimoli 1L,"Minyak, Beras & Sembako",19500,21500,12,25,2,0.093,537500,50000,2.08,19.26,Cukup Laris,Training
+P003,Minyak Goreng Sania 2L,"Minyak, Beras & Sembako",37500,40000,6,10,1,0.063,400000,25000,1.67,10.37,Cukup Laris,Training
+P004,Minyak Goreng Eceran 250ml,"Minyak, Beras & Sembako",4000,5000,20,60,4,0.2,300000,60000,3.0,32.35,Laris,Training
+P005,Beras Anggur Hijau 5kg,"Minyak, Beras & Sembako",72000,76000,6,16,2,0.053,1216000,64000,2.67,22.41,Laris,Training
+P006,Beras Gandrung 5kg,"Minyak, Beras & Sembako",70000,74000,6,14,2,0.054,1036000,56000,2.33,19.16,Cukup Laris,Training
+P007,Beras Eceran 1kg,"Minyak, Beras & Sembako",13000,14500,25,75,3,0.103,1087500,112500,3.0,43.42,Laris,Training
+P008,Gula Putih 1kg,"Minyak, Beras & Sembako",17000,18500,20,70,4,0.081,1295000,105000,3.5,43.69,Laris,Training
+P009,Gula Merah 250g,"Minyak, Beras & Sembako",5000,6000,12,28,2,0.167,168000,28000,2.33,17.72,Cukup Laris,Training
+P010,Telur Ayam 1kg,"Minyak, Beras & Sembako",27000,29000,15,100,5,0.069,2900000,200000,6.67,79.7,Laris,Training
+P011,Santan Kara 65ml,"Minyak, Beras & Sembako",3500,4500,20,35,2,0.222,157500,35000,1.75,17.37,Cukup Laris,Training
+P012,Bihun Jagung,"Minyak, Beras & Sembako",3500,4500,12,15,1,0.222,67500,15000,1.25,7.83,Kurang Laris,Training
+P013,Tepung Terigu Segitiga Biru 1kg,Tepung,12000,13500,15,50,3,0.111,675000,75000,3.33,34.23,Laris,Testing
+P014,Tepung Tapioka (Kanji) 500g,Tepung,5500,7000,12,28,2,0.214,196000,42000,2.33,19.86,Cukup Laris,Training
+P015,Tepung Beras Rose Brand 500g,Tepung,6500,8000,12,24,2,0.188,192000,36000,2.0,16.51,Cukup Laris,Training
+P016,Tepung Ketan Rose Brand 500g,Tepung,9000,11000,6,8,1,0.182,88000,16000,1.33,6.96,Kurang Laris,Training
+P017,Tepung Maizena,Tepung,4000,5000,8,7,1,0.2,35000,7000,0.88,3.16,Kurang Laris,Training
+P018,Tepung Bumbu Serbaguna Sachet,Tepung,2000,2500,30,55,3,0.2,137500,27500,1.83,20.7,Laris,Training
+P019,Garam Halus,Bumbu & Saus,2500,3500,20,30,2,0.286,105000,30000,1.5,14.38,Cukup Laris,Testing
+P020,Garam Kasar,Bumbu & Saus,2000,3000,15,14,1,0.333,42000,14000,0.93,5.93,Kurang Laris,Training
+P021,Micin Sasa Sachet,Bumbu & Saus,800,1000,50,75,3,0.2,75000,15000,1.5,21.23,Laris,Training
+P022,Masako Sapi Sachet,Bumbu & Saus,600,1000,40,55,2,0.4,55000,22000,1.38,17.63,Cukup Laris,Training
+P023,Royco Ayam Sachet,Bumbu & Saus,600,1000,50,70,3,0.4,70000,28000,1.4,21.71,Laris,Training
+P024,Lada Bubuk Sachet,Bumbu & Saus,800,1000,40,50,2,0.2,50000,10000,1.25,14.17,Cukup Laris,Training
+P025,Ketumbar Bubuk Sachet,Bumbu & Saus,800,1000,40,35,2,0.2,35000,7000,0.88,8.84,Kurang Laris,Training
+P026,Kunyit Bubuk Sachet,Bumbu & Saus,800,1000,30,18,1,0.2,18000,3600,0.6,3.53,Kurang Laris,Training
+P027,Bumbu Racik Sachet,Bumbu & Saus,2000,2500,30,45,2,0.2,112500,22500,1.5,16.28,Cukup Laris,Training
+P028,Terasi Sachet,Bumbu & Saus,700,1000,40,40,2,0.3,40000,12000,1.0,11.23,Cukup Laris,Training
+P029,Kecap Manis ABC 135ml,Bumbu & Saus,8000,9500,10,22,2,0.158,209000,33000,2.2,16.62,Cukup Laris,Training
+P030,Kecap Sachet,Bumbu & Saus,800,1000,30,40,2,0.2,40000,8000,1.33,12.24,Cukup Laris,Testing
+P031,Saos Sambal ABC 135ml,Bumbu & Saus,7500,9000,8,14,1,0.167,126000,21000,1.75,10.97,Cukup Laris,Training
+P032,Saos Sambal Sachet,Bumbu & Saus,700,1000,40,45,2,0.3,45000,13500,1.13,13.08,Cukup Laris,Testing
+P033,Sabun Mandi Shinzui Batang,Sabun & Deterjen,3800,5000,36,95,4,0.24,475000,114000,2.64,45.95,Laris,Testing
+P034,Sabun Mandi Lifebuoy Batang,Sabun & Deterjen,3500,4500,30,45,3,0.222,202500,45000,1.5,19.72,Cukup Laris,Training
+P035,Sabun Mandi Lux Batang,Sabun & Deterjen,3800,5000,25,35,3,0.24,175000,42000,1.4,16.74,Cukup Laris,Training
+P036,Sabun Mandi Nuvo Batang,Sabun & Deterjen,3300,4500,15,18,2,0.267,81000,21600,1.2,9.2,Kurang Laris,Training
+P037,Sabun Mandi Cair Lifebuoy Refill,Sabun & Deterjen,15500,17500,8,12,1,0.114,210000,24000,1.5,9.81,Kurang Laris,Training
+P038,Rinso Bubuk 5000-an,Sabun & Deterjen,4200,5000,30,70,3,0.16,350000,56000,2.33,30.53,Laris,Training
+P039,Daia Bubuk 5000-an,Sabun & Deterjen,4200,5000,30,65,3,0.16,325000,52000,2.17,28.09,Laris,Training
+P040,So Klin Cair Sachet,Sabun & Deterjen,850,1000,60,90,3,0.15,90000,13500,1.5,24.04,Laris,Training
+P041,Rinso Cair Sachet,Sabun & Deterjen,850,1000,60,95,3,0.15,95000,14250,1.58,25.58,Laris,Testing
+P042,Sunlight Cuci Piring 750ml,Sabun & Deterjen,14500,16500,8,16,1,0.121,264000,32000,2.0,14.27,Cukup Laris,Training
+P043,Sunlight Sachet,Sabun & Deterjen,850,1000,40,60,3,0.15,60000,9000,1.5,17.26,Cukup Laris,Training
+P044,Molto Pelembut Sachet,Sabun & Deterjen,850,1000,40,50,3,0.15,50000,7500,1.25,13.79,Cukup Laris,Training
+P045,Kispray Refill 5000-an,Sabun & Deterjen,4200,5000,20,30,2,0.16,150000,24000,1.5,13.46,Cukup Laris,Training
+P046,Wipol 5000-an,Sabun & Deterjen,4200,5000,15,16,1,0.16,80000,12800,1.07,6.8,Kurang Laris,Training
+P047,Sampo Sunsilk Sachet,Perawatan Diri,800,1000,50,80,3,0.2,80000,16000,1.6,22.88,Laris,Training
+P048,Sampo Clear Sachet,Perawatan Diri,800,1000,40,55,3,0.2,55000,11000,1.38,15.95,Cukup Laris,Training
+P049,Sampo Pantene Sachet,Perawatan Diri,800,1000,30,32,2,0.2,32000,6400,1.07,9.07,Kurang Laris,Testing
+P050,Sampo Lifebuoy Botol 170ml,Perawatan Diri,19000,22000,4,5,1,0.136,110000,15000,1.25,5.8,Kurang Laris,Training
+P051,Pasta Gigi Pepsodent 190g,Perawatan Diri,11000,13000,12,18,2,0.154,234000,36000,1.5,12.86,Cukup Laris,Training
+P052,Pasta Gigi Close Up,Perawatan Diri,12000,14000,8,10,1,0.143,140000,20000,1.25,7.58,Kurang Laris,Training
+P053,Sikat Gigi Formula,Perawatan Diri,3500,5000,15,14,1,0.3,70000,21000,0.93,7.0,Kurang Laris,Training
+P054,Cotton Bud,Perawatan Diri,2000,3000,12,9,1,0.333,27000,9000,0.75,3.26,Kurang Laris,Testing
+P055,Kapas Kecantikan,Perawatan Diri,6000,8000,6,5,1,0.25,40000,10000,0.83,3.01,Kurang Laris,Training
+P056,Softex Pembalut,Perawatan Diri,9500,11000,12,18,2,0.136,198000,27000,1.5,11.48,Cukup Laris,Training
+P057,Laurier Pembalut,Perawatan Diri,12000,14000,8,10,1,0.143,140000,20000,1.25,7.58,Kurang Laris,Training
+P058,Rexona Roll On,Perawatan Diri,17000,20000,4,4,1,0.15,80000,12000,1.0,3.92,Kurang Laris,Training
+P059,Minyak Telon My Baby 60ml,Perawatan Diri,18000,21000,5,6,1,0.143,126000,18000,1.2,6.21,Kurang Laris,Training
+P060,Indomie Goreng,Mie & Instan,2900,3500,80,200,4,0.171,700000,120000,2.5,67.51,Laris,Training
+P061,Indomie Soto,Mie & Instan,2700,3300,60,90,3,0.182,297000,54000,1.5,30.23,Laris,Training
+P062,Indomie Kari Ayam,Mie & Instan,2800,3400,40,60,3,0.176,204000,36000,1.5,21.39,Laris,Training
+P063,Mie Sedaap Goreng,Mie & Instan,2800,3400,40,70,3,0.176,238000,42000,1.75,25.55,Laris,Testing
+P064,Mie Sedaap Soto,Mie & Instan,2600,3200,30,40,2,0.188,128000,24000,1.33,14.68,Cukup Laris,Testing
+P065,Sarimi Isi 2,Mie & Instan,3800,4500,20,22,2,0.156,99000,15400,1.1,8.58,Kurang Laris,Testing
+P066,Pop Mie Ayam,Mie & Instan,4800,6000,24,30,2,0.2,180000,36000,1.25,14.08,Cukup Laris,Training
+P067,Pop Mie Baso,Mie & Instan,4800,6000,24,25,2,0.2,150000,30000,1.04,11.13,Cukup Laris,Training
+P068,Sosis Siap Makan,Mie & Instan,2500,3500,10,6,1,0.286,21000,6000,0.6,1.46,Kurang Laris,Training
+P069,Aqua Botol Sedang 600ml,Minuman,2900,4000,48,70,3,0.275,280000,77000,1.46,29.48,Laris,Training
+P070,Aqua Botol Besar 1.5L,Minuman,5500,7000,24,32,2,0.214,224000,48000,1.33,16.72,Cukup Laris,Training
+P071,Le Minerale 600ml,Minuman,2900,3800,24,45,3,0.237,171000,40500,1.88,20.85,Laris,Training
+P072,Teh Pucuk Harum 350ml,Minuman,3000,4000,48,110,4,0.25,440000,110000,2.29,46.69,Laris,Training
+P073,Teh Gelas,Minuman,800,1000,48,120,3,0.2,120000,24000,2.5,36.6,Laris,Training
+P074,Teh Botol Sosro 450ml,Minuman,3700,5000,24,40,3,0.26,200000,52000,1.67,20.58,Laris,Testing
+P075,Yakult (botol),Minuman,2200,2500,20,60,6,0.12,150000,18000,3.0,25.94,Laris,Training
+P076,Teh Celup Sariwangi,Minuman,5500,7000,15,20,1,0.214,140000,30000,1.33,11.54,Cukup Laris,Testing
+P077,Nutrisari Sachet,Minuman,1200,1500,30,35,2,0.2,52500,10500,1.17,10.79,Cukup Laris,Training
+P078,Kopi Kapal Api Bubuk Sachet,Minuman,1200,1500,50,120,3,0.2,180000,36000,2.4,37.95,Laris,Training
+P079,Luwak White Koffie Sachet,Minuman,1200,1500,40,65,3,0.2,97500,19500,1.63,20.49,Laris,Testing
+P080,Kopi Susu ABC Sachet,Minuman,1200,1500,40,60,3,0.2,90000,18000,1.5,18.64,Cukup Laris,Training
+P081,Good Day Sachet,Minuman,1600,2000,40,80,3,0.2,160000,32000,2.0,27.27,Laris,Training
+P082,Beng-Beng Drink Sachet,Minuman,1600,2000,20,18,1,0.2,36000,7200,0.9,5.54,Kurang Laris,Training
+P083,Susu Kental Manis Indomilk Sachet,Minuman,1300,1500,36,70,3,0.133,105000,14000,1.94,22.22,Laris,Training
+P084,Chitato 68g,Snack,9500,11000,10,14,2,0.136,154000,21000,1.4,9.27,Kurang Laris,Testing
+P085,Taro Net,Snack,5500,7000,12,16,2,0.214,112000,24000,1.33,9.81,Kurang Laris,Training
+P086,Biskuit Roma Kelapa,Snack,7500,9000,8,10,1,0.167,90000,15000,1.25,6.81,Kurang Laris,Training
+P087,Oreo Sachet,Snack,1800,2500,24,25,2,0.28,62500,17500,1.04,9.23,Kurang Laris,Training
+P088,Beng Beng,Snack,1700,2500,30,40,2,0.32,100000,32000,1.33,15.9,Cukup Laris,Testing
+P089,Choki Choki,Snack,800,1000,40,35,2,0.2,35000,7000,0.88,8.84,Kurang Laris,Training
+P090,Kerupuk Kemasan Kecil,Snack,800,1000,40,50,3,0.2,50000,10000,1.25,14.17,Cukup Laris,Training
+P091,Permen Kopiko,Snack,700,1000,60,45,2,0.3,45000,13500,0.75,11.26,Cukup Laris,Training
+P092,Gas LPG 3kg,Kebutuhan Rumah,18500,21000,10,60,8,0.119,1260000,150000,6.0,60.69,Laris,Training
+P093,Tisu Paseo,Kebutuhan Rumah,11000,13000,10,15,1,0.154,195000,30000,1.5,11.33,Cukup Laris,Testing
+P094,Tisu Toilet,Kebutuhan Rumah,3500,5000,15,12,1,0.3,60000,18000,0.8,5.49,Kurang Laris,Testing
+P095,Obat Nyamuk Bakar,Kebutuhan Rumah,5500,7000,10,14,1,0.214,98000,21000,1.4,9.27,Kurang Laris,Training
+P096,Baterai ABC AA,Kebutuhan Rumah,4000,5500,12,8,1,0.273,44000,12000,0.67,3.11,Kurang Laris,Testing
+P097,Korek Api Gas,Kebutuhan Rumah,2500,4000,20,25,2,0.375,100000,37500,1.25,13.29,Cukup Laris,Training
+P098,Kantong Plastik Kresek,Kebutuhan Rumah,9000,11000,8,12,1,0.182,132000,24000,1.5,9.81,Kurang Laris,Training
+P099,Lilin,Kebutuhan Rumah,5000,7000,6,3,1,0.286,21000,6000,0.5,0.37,Kurang Laris,Training
